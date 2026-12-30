@@ -197,7 +197,7 @@ Tooling is pinned in `mise.toml`:
 ```sh
 mise install       # go, golangci-lint, pre-commit, gitleaks, actionlint
 mise run check     # gofmt check, vet, lint, test (same as CI)
-mise run hooks     # install the git pre-commit hook (once per clone)
+mise run hooks     # install the pre-commit and pre-push hooks (once per clone)
 ```
 
 The pre-commit hook runs gofmt, `go vet`, golangci-lint and gitleaks (and
