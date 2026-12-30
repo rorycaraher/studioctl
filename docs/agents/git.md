@@ -9,8 +9,10 @@
 
 ## Stays manual
 
-- Committing or pushing to `main`, and merging into it. `main` has no branch
-  protection and is the source for releases.
+- Committing or pushing to `main`, and merging into it. `main` is the source
+  for releases. The `protect-main` GitHub ruleset requires a PR that is up to
+  date with `main` and has a passing CI `check` job, with no bypass. If you
+  rename that job in `ci.yml`, update the ruleset too, or no PR can merge.
 - Creating, pushing or deleting tags. A `v*` tag publishes a release with no
   review step.
 - Merge, rebase, reset, stash, file-restore, switching to an existing branch,
